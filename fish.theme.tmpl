@@ -1,0 +1,55 @@
+---
+spn:
+  version: "1.4.0"
+  matrix: [flavor]
+  filename: "themes/sp_night_{{ .Flavor }}.theme"
+---
+# name: 'SP Night {{ .FlavorLabel }}'
+# url: '{{ .Repo }}'
+# preferred_background: {{ nohash .R.ui.bg }}
+#
+# {{ .FlavorDesc }}
+# Generated from the SP Night palette — do not edit by hand.
+#
+# install: {{ .Install }}
+# enable:  {{ .Activate }}
+
+# The command line.
+fish_color_normal {{ nohash .R.ui.fg }}
+fish_color_command {{ nohash .R.syntax.function }}
+fish_color_function {{ nohash .R.syntax.function }}
+fish_color_builtin {{ nohash .R.syntax.builtin }}
+fish_color_keyword {{ nohash .R.syntax.keyword }}
+fish_color_param {{ nohash .R.syntax.variable }}
+fish_color_option {{ nohash .R.syntax.attribute }}
+fish_color_quote {{ nohash .R.syntax.string }}
+fish_color_escape {{ nohash .R.syntax.escape }}
+fish_color_operator {{ nohash .R.syntax.operator }}
+fish_color_redirection {{ nohash .R.syntax.operator }}
+fish_color_end {{ nohash .R.syntax.punctuation }}
+fish_color_comment {{ nohash .R.syntax.comment }}
+fish_color_error {{ nohash .R.diagnostic.error }}
+fish_color_valid_path --underline
+fish_color_autosuggestion {{ nohash .R.ui.fg_muted }}
+fish_color_cancel {{ nohash .R.ui.fg_muted }}
+fish_color_selection --background={{ nohash .R.ui.selection }}
+fish_color_search_match --background={{ nohash .R.ui.selection }}
+fish_color_history_current --bold
+
+# What fish's own prompts read.
+fish_color_cwd {{ nohash .R.ui.accent }}
+fish_color_cwd_root {{ nohash .R.diagnostic.error }}
+fish_color_user {{ nohash .R.ui.fg_dim }}
+fish_color_host {{ nohash .R.ui.accent_alt }}
+fish_color_host_remote {{ nohash .R.diagnostic.warn }}
+fish_color_status {{ nohash .R.diagnostic.error }}
+
+# The completion pager.
+fish_pager_color_completion {{ nohash .R.ui.fg }}
+fish_pager_color_prefix {{ nohash .R.ui.match }}
+fish_pager_color_description {{ nohash .R.ui.fg_dim }}
+fish_pager_color_progress {{ nohash .R.ui.fg_dim }}
+fish_pager_color_selected_background --background={{ nohash .R.ui.selection }}
+fish_pager_color_selected_completion {{ nohash .R.ui.fg_bright }}
+fish_pager_color_selected_prefix {{ nohash .R.ui.accent }}
+fish_pager_color_selected_description {{ nohash .R.ui.fg_dim }}

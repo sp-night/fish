@@ -1,0 +1,49 @@
+# name: 'SP Night Pico do Jaraguá'
+# url: 'https://github.com/sp-night/fish'
+# preferred_background: 0c100d
+#
+# A mesma noite, vista do ponto mais alto da cidade. O escuro do noite girado para o verde da mata fechada — e a torre vermelha e branca acesa no topo.
+# Generated from the SP Night palette — do not edit by hand.
+#
+# install: ~/.config/fish/themes/sp_night_jaragua.theme
+# enable:  fish_config theme choose sp_night_jaragua
+
+# The command line.
+fish_color_normal d3dad5
+fish_color_command 60bfb8
+fish_color_function 60bfb8
+fish_color_builtin f5c66b
+fish_color_keyword 6e92de
+fish_color_param d3dad5
+fish_color_option f5c66b
+fish_color_quote 79d488
+fish_color_escape 05b89e
+fish_color_operator 60bfb8
+fish_color_redirection 60bfb8
+fish_color_end 868b87
+fish_color_comment 868b87
+fish_color_error ea5d5d
+fish_color_valid_path --underline
+fish_color_autosuggestion 707471
+fish_color_cancel 707471
+fish_color_selection --background=202622
+fish_color_search_match --background=202622
+fish_color_history_current --bold
+
+# What fish's own prompts read.
+fish_color_cwd f2984a
+fish_color_cwd_root ea5d5d
+fish_color_user 868b87
+fish_color_host 6e92de
+fish_color_host_remote f5c66b
+fish_color_status ea5d5d
+
+# The completion pager.
+fish_pager_color_completion d3dad5
+fish_pager_color_prefix f5c66b
+fish_pager_color_description 868b87
+fish_pager_color_progress 868b87
+fish_pager_color_selected_background --background=202622
+fish_pager_color_selected_completion e7eee9
+fish_pager_color_selected_prefix f2984a
+fish_pager_color_selected_description 868b87
