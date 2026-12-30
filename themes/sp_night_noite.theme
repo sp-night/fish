@@ -13,37 +13,37 @@ fish_color_normal d3d7eb
 fish_color_command 5dbec4
 fish_color_function 5dbec4
 fish_color_builtin f5c66b
-fish_color_keyword 6e92de
+fish_color_keyword 7a9eea
 fish_color_param d3d7eb
 fish_color_option f5c66b
 fish_color_quote 89d093
 fish_color_escape 38b59e
 fish_color_operator 5dbec4
 fish_color_redirection 5dbec4
-fish_color_end 868999
-fish_color_comment 868999
-fish_color_error ea5d5d
+fish_color_end 9fa2b3
+fish_color_comment 9fa2b3
+fish_color_error ea7a76
 fish_color_valid_path --underline
-fish_color_autosuggestion 707380
-fish_color_cancel 707380
+fish_color_autosuggestion 878a97
+fish_color_cancel 878a97
 fish_color_selection --background=272937
 fish_color_search_match --background=272937
 fish_color_history_current --bold
 
 # What fish's own prompts read.
 fish_color_cwd f2984a
-fish_color_cwd_root ea5d5d
-fish_color_user 868999
-fish_color_host 6e92de
+fish_color_cwd_root ea7a76
+fish_color_user 9fa2b3
+fish_color_host 7a9eea
 fish_color_host_remote f5c66b
-fish_color_status ea5d5d
+fish_color_status ea7a76
 
 # The completion pager.
 fish_pager_color_completion d3d7eb
 fish_pager_color_prefix f5c66b
-fish_pager_color_description 868999
-fish_pager_color_progress 868999
+fish_pager_color_description 9fa2b3
+fish_pager_color_progress 9fa2b3
 fish_pager_color_selected_background --background=272937
 fish_pager_color_selected_completion e7ebff
 fish_pager_color_selected_prefix f2984a
-fish_pager_color_selected_description 868999
+fish_pager_color_selected_description 9fa2b3
