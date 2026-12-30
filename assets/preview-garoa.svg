@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="462" viewBox="0 0 840 462" role="img" aria-label="Fish themed with SP Night Garoa">
+  <style>.mono { font: 15px ui-monospace, 'JetBrains Mono', 'Fira Code', Menlo, monospace; }</style>
+  <rect width="840" height="462" rx="12" fill="#1c1e20"/>
+  <rect x="0.5" y="0.5" width="839" height="461" rx="11.5" fill="none" stroke="#414346"/>
+  <text x="26" y="44" xml:space="preserve" class="mono"><tspan fill="#e3a068">~/sp-night </tspan><tspan fill="#7993cb">❯ </tspan><tspan fill="#7993cb">for </tspan><tspan fill="#c7cdd6">f </tspan><tspan fill="#7993cb">in </tspan><tspan fill="#c7cdd6">*.json</tspan><tspan fill="#8d949f">; </tspan><tspan fill="#77babf">jq </tspan><tspan fill="#e7cb8a">-r </tspan><tspan fill="#9acaa2">'.name'</tspan><tspan fill="#c7cdd6"> $f</tspan><tspan fill="#8d949f">; </tspan><tspan fill="#7993cb">end</tspan></text>
+  <text x="26" y="70" xml:space="preserve" class="mono"><tspan fill="#e3a068">~/sp-night </tspan><tspan fill="#7993cb">❯ </tspan><tspan fill="#e7cb8a">echo </tspan><tspan fill="#9acaa2">"garoa</tspan><tspan fill="#56b19f">\n</tspan><tspan fill="#9acaa2">"</tspan><tspan fill="#77babf"> &gt; </tspan><tspan fill="#77babf">notes.txt</tspan></text>
+  <text x="26" y="96" xml:space="preserve" class="mono"><tspan fill="#e3a068">~/sp-night </tspan><tspan fill="#7993cb">❯ </tspan><tspan fill="#d87676">gti </tspan><tspan fill="#c7cdd6">status</tspan></text>
+  <text x="26" y="148" xml:space="preserve" class="mono"><tspan fill="#e3a068">~/sp-night </tspan><tspan fill="#7993cb">❯ </tspan><tspan fill="#77babf">git </tspan><tspan fill="#c7cdd6">sta</tspan><tspan fill="#767d88">tus --short</tspan></text>
+  <text x="26" y="174" xml:space="preserve" class="mono"><tspan fill="#e7cb8a">sta</tspan><tspan fill="#dae1ea">sh   </tspan><tspan fill="#8d949f">(Put your changes away)</tspan></text>
+  <text x="26" y="200" xml:space="preserve" class="mono"><tspan fill="#e7cb8a">sta</tspan><tspan fill="#c7cdd6">tus  </tspan><tspan fill="#8d949f">(Show the working tree status)</tspan></text>
+  <text x="26" y="384" class="mono" fill="#767d88" font-size="12">the roles behind the variables</text>
+  <rect x="26.0" y="396" width="82.2" height="26" rx="4" fill="#77babf"/>
+  <rect x="114.2" y="396" width="82.2" height="26" rx="4" fill="#e7cb8a"/>
+  <rect x="202.4" y="396" width="82.2" height="26" rx="4" fill="#7993cb"/>
+  <rect x="290.7" y="396" width="82.2" height="26" rx="4" fill="#9acaa2"/>
+  <rect x="378.9" y="396" width="82.2" height="26" rx="4" fill="#56b19f"/>
+  <rect x="467.1" y="396" width="82.2" height="26" rx="4" fill="#d87676"/>
+  <rect x="555.3" y="396" width="82.2" height="26" rx="4" fill="#e7cb8a"/>
+  <rect x="643.6" y="396" width="82.2" height="26" rx="4" fill="#767d88"/>
+  <rect x="731.8" y="396" width="82.2" height="26" rx="4" fill="#313436"/>
+</svg>
